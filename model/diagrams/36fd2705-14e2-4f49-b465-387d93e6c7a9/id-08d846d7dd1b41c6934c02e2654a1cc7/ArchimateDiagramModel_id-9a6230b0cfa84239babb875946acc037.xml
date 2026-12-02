@@ -63,6 +63,15 @@
           xsi:type="archimate:AggregationRelationship"
           href="AggregationRelationship_id-da760961ac474d38b39c7cea6c163fbb.xml#id-da760961ac474d38b39c7cea6c163fbb"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-56b73fba93b541bdb4e5f36fe64a4b5c"
+        source="id-0da6cf53974244babc566a2168ab518d"
+        target="id-0cab42a8bc684c908282c3459c2eb9fa">
+      <archimateRelationship
+          xsi:type="archimate:AggregationRelationship"
+          href="AggregationRelationship_id-5b862ff383d74a27bbb1de84d9d0e21a.xml#id-5b862ff383d74a27bbb1de84d9d0e21a"/>
+    </sourceConnections>
     <bounds
         x="60"
         y="12"
@@ -162,6 +171,10 @@
         targetConnections="id-84be8f614fd04022967bf858ea5c8aad"
         textPosition="1"
         type="1">
+      <sourceConnections
+          id="id-4241f8de7bb74564b3bcd06283dddc31"
+          source="id-890c913de0484a92885187dcd2a78f9b"
+          target="id-e089310ec49548c387632c6fee988889"/>
       <bounds
           x="684"
           y="24"
@@ -348,6 +361,70 @@
         y="72"
         width="185"
         height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-0cab42a8bc684c908282c3459c2eb9fa"
+      targetConnections="id-56b73fba93b541bdb4e5f36fe64a4b5c"
+      type="1">
+    <sourceConnections
+        id="id-9fc0cd5048544bd4b94e888cdbe854c0"
+        source="id-0cab42a8bc684c908282c3459c2eb9fa"
+        target="id-d21e24b22ff2484ba1cdfa6ffa57d2bb"/>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-f5eda9010da84786b1efe96b3e5b82f7"
+        source="id-0cab42a8bc684c908282c3459c2eb9fa"
+        target="id-a26de413793a45c09b3f86e94c1f3c80">
+      <archimateRelationship
+          xsi:type="archimate:RealizationRelationship"
+          href="RealizationRelationship_id-b1989d28ff57468793addb2542dbf09c.xml#id-b1989d28ff57468793addb2542dbf09c"/>
+    </sourceConnections>
+    <bounds
+        x="1147"
+        y="446"
+        width="150"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-61e3076bbe1045c097d0fe777594c809.xml#id-61e3076bbe1045c097d0fe777594c809"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-d21e24b22ff2484ba1cdfa6ffa57d2bb"
+      targetConnections="id-9fc0cd5048544bd4b94e888cdbe854c0"
+      textAlignment="1"
+      content="Stond bij gegevensuitwisseling maar hoort in dit domein">
+    <bounds
+        x="1281"
+        y="578"
+        width="185"
+        height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-e089310ec49548c387632c6fee988889"
+      targetConnections="id-4241f8de7bb74564b3bcd06283dddc31"
+      textAlignment="1"
+      content="Ketenvoorziening is uitgefaseerd, kan hier weg">
+    <bounds
+        x="900"
+        y="324"
+        width="185"
+        height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-a26de413793a45c09b3f86e94c1f3c80"
+      targetConnections="id-f5eda9010da84786b1efe96b3e5b82f7">
+    <bounds
+        x="972"
+        y="564"
+        width="192"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_33bc3a46-bf4d-42d0-a327-687c1862183d.xml#33bc3a46-bf4d-42d0-a327-687c1862183d"/>
   </children>
   <properties
       key="Publiceren"
