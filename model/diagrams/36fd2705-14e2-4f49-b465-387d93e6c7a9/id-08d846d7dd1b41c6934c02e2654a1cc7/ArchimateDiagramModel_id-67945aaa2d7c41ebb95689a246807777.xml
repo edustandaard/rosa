@@ -111,7 +111,7 @@
     <bounds
         x="12"
         y="12"
-        width="1225"
+        width="1297"
         height="277"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -124,9 +124,28 @@
           id="id-9a84381fb48440d588090c1600d14f76"
           source="id-236e6234096d47b29c7102a6d7477651"
           target="id-f2bd1af0f3724569aad555574bbc1cd1">
+        <bendpoints
+            startX="54"
+            startY="57"
+            endX="-144"
+            endY="-51"/>
+        <bendpoints
+            startX="186"
+            startY="57"
+            endX="-12"
+            endY="-51"/>
         <archimateRelationship
             xsi:type="archimate:RealizationRelationship"
             href="RealizationRelationship_id-3bae58abc5ba45239a0611cfd88b1e3d.xml#id-3bae58abc5ba45239a0611cfd88b1e3d"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-2604a413c6f34c4490ccd7f1a6a96e8c"
+          source="id-236e6234096d47b29c7102a6d7477651"
+          target="id-4b405ea9775a49539725dda43fc379e2">
+        <archimateRelationship
+            xsi:type="archimate:RealizationRelationship"
+            href="RealizationRelationship_id-849701dde94d46c0ab9bf761ce29fc4a.xml#id-849701dde94d46c0ab9bf761ce29fc4a"/>
       </sourceConnections>
       <bounds
           x="636"
@@ -178,10 +197,10 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-4b405ea9775a49539725dda43fc379e2"
-        targetConnections="id-4169e23183be4663978e766b19a6ccf9"
+        targetConnections="id-4169e23183be4663978e766b19a6ccf9 id-2604a413c6f34c4490ccd7f1a6a96e8c id-aef9e6ba34b744b18936cae4eca96f9c"
         textPosition="1">
       <bounds
-          x="1032"
+          x="642"
           y="144"
           width="169"
           height="55"/>
@@ -193,9 +212,10 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-3f25467e74f941f19360a63f68f167e5"
         targetConnections="id-6e2521e49a1d4fbabd04c3c0b8b408e6"
+        fillColor="#ffff80"
         textPosition="1">
       <bounds
-          x="1026"
+          x="840"
           y="36"
           width="181"
           height="55"/>
@@ -209,7 +229,7 @@
         targetConnections="id-9a84381fb48440d588090c1600d14f76 id-d206ad34593e421cad1c07a8bb570ece"
         textPosition="1">
       <bounds
-          x="642"
+          x="840"
           y="144"
           width="169"
           height="55"/>
@@ -233,7 +253,7 @@
             href="RealizationRelationship_id-04e38a24d4ff47c89ed4a25bfbd6044c.xml#id-04e38a24d4ff47c89ed4a25bfbd6044c"/>
       </sourceConnections>
       <bounds
-          x="828"
+          x="1044"
           y="36"
           width="181"
           height="55"/>
@@ -247,7 +267,7 @@
         targetConnections="id-49aed8a4993b430b840f5768329647d8 id-a5aa3a88da1648feb2305881918f03ab"
         textPosition="1">
       <bounds
-          x="840"
+          x="1056"
           y="144"
           width="169"
           height="55"/>
@@ -259,6 +279,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-f9c892fe456940df9b5bd6e4aec9231c"
         targetConnections="id-5ab1f60601db47338cdb99e3541ad2de"
+        fillColor="#ffff80"
         textPosition="1"
         type="1">
       <sourceConnections
@@ -377,6 +398,21 @@
     <archimateElement
         xsi:type="archimate:ApplicationComponent"
         href="ApplicationComponent_9ff1c594-a0fb-4137-a4b4-7b9718ef0b76.xml#9ff1c594-a0fb-4137-a4b4-7b9718ef0b76"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-68c400011f04468e98751144582cfd10"
+      textAlignment="1"
+      content="Edu-V keurmerkregister?&#xD;&#xA;">
+    <sourceConnections
+        id="id-aef9e6ba34b744b18936cae4eca96f9c"
+        source="id-68c400011f04468e98751144582cfd10"
+        target="id-4b405ea9775a49539725dda43fc379e2"/>
+    <bounds
+        x="648"
+        y="372"
+        width="185"
+        height="80"/>
   </children>
   <properties
       key="Publiceren"
