@@ -108,6 +108,24 @@
           xsi:type="archimate:AggregationRelationship"
           href="AggregationRelationship_id-55e0f6a9550e4c87b79669459c0feb08.xml#id-55e0f6a9550e4c87b79669459c0feb08"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-41b28f9601f54eafb2b50beb35a3029d"
+        source="id-43a4495196034b68893dde151e8ca174"
+        target="id-deb3e8f44d4d484eb8a0679b468526d5">
+      <archimateRelationship
+          xsi:type="archimate:AggregationRelationship"
+          href="AggregationRelationship_id-4a5dd84910094b4ba308a9cdcbc8fa8e.xml#id-4a5dd84910094b4ba308a9cdcbc8fa8e"/>
+    </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-94e6a523977841748c19609bd222a05f"
+        source="id-43a4495196034b68893dde151e8ca174"
+        target="id-34fdd592c2fd4e5c883ecc70948e91a4">
+      <archimateRelationship
+          xsi:type="archimate:AggregationRelationship"
+          href="AggregationRelationship_id-e63cec35a52e42e3b576b1104b2bdf6e.xml#id-e63cec35a52e42e3b576b1104b2bdf6e"/>
+    </sourceConnections>
     <bounds
         x="12"
         y="12"
@@ -411,6 +429,52 @@
     <bounds
         x="648"
         y="372"
+        width="185"
+        height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-deb3e8f44d4d484eb8a0679b468526d5"
+      targetConnections="id-41b28f9601f54eafb2b50beb35a3029d">
+    <sourceConnections
+        id="id-aa6faf71de734b1ab2d7a41e3f15417c"
+        source="id-deb3e8f44d4d484eb8a0679b468526d5"
+        target="id-1329aef1c31549f48ea9760fc911e4c0"/>
+    <bounds
+        x="343"
+        y="509"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-6713e2bdca034226b7f0bc3c2e4a6e76.xml#id-6713e2bdca034226b7f0bc3c2e4a6e76"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-34fdd592c2fd4e5c883ecc70948e91a4"
+      targetConnections="id-94e6a523977841748c19609bd222a05f">
+    <sourceConnections
+        id="id-846a6c75f30e4417bd3b16a975c6e427"
+        source="id-34fdd592c2fd4e5c883ecc70948e91a4"
+        target="id-1329aef1c31549f48ea9760fc911e4c0"/>
+    <bounds
+        x="223"
+        y="549"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-2cf44bf57f874b438a1dae1f768d9e37.xml#id-2cf44bf57f874b438a1dae1f768d9e37"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-1329aef1c31549f48ea9760fc911e4c0"
+      targetConnections="id-aa6faf71de734b1ab2d7a41e3f15417c id-846a6c75f30e4417bd3b16a975c6e427"
+      textAlignment="1"
+      content="deze twee komen er nog bij nav de update van Dennis">
+    <bounds
+        x="444"
+        y="648"
         width="185"
         height="80"/>
   </children>

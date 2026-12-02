@@ -25,6 +25,15 @@
           xsi:type="archimate:AggregationRelationship"
           href="AggregationRelationship_id-bdc32d1c26b145aa953785d7dd9f9303.xml#id-bdc32d1c26b145aa953785d7dd9f9303"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-0c42ed09d12043aea84376cda108a083"
+        source="id-33124ebe3cb441a2bab47a2c93ef8bd7"
+        target="id-7812831243e842ca8eecfbf2777c81a0">
+      <archimateRelationship
+          xsi:type="archimate:AggregationRelationship"
+          href="AggregationRelationship_id-dc5dd9609dfe474f91bafcf72f07ba64.xml#id-dc5dd9609dfe474f91bafcf72f07ba64"/>
+    </sourceConnections>
     <bounds
         x="96"
         y="84"
@@ -62,5 +71,33 @@
     <archimateElement
         xsi:type="archimate:Grouping"
         href="Grouping_id-13dddf1aec9d429fa4663778d8c6980d.xml#id-13dddf1aec9d429fa4663778d8c6980d"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-7812831243e842ca8eecfbf2777c81a0"
+      targetConnections="id-0c42ed09d12043aea84376cda108a083 id-5295e43821814a8abf7b55cb267900dd">
+    <bounds
+        x="619"
+        y="201"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_d765f090-d4dd-44db-b378-bf9d87b7c5bd.xml#d765f090-d4dd-44db-b378-bf9d87b7c5bd"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-69da9e7eeb5e40d6a25586d0110fd2a8"
+      textAlignment="1"
+      content="De dienst is en een voorziening waarmee je de organisatie van je onderwijs kunt ondersteunen maar ondersteunt ook de implementatie van een IBP-maatregel (in de FOSA hebben we dat ook zo gemodelleerd).">
+    <sourceConnections
+        id="id-5295e43821814a8abf7b55cb267900dd"
+        source="id-69da9e7eeb5e40d6a25586d0110fd2a8"
+        target="id-7812831243e842ca8eecfbf2777c81a0"/>
+    <bounds
+        x="864"
+        y="189"
+        width="241"
+        height="148"/>
   </children>
 </archimate:ArchimateDiagramModel>
